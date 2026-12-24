@@ -1,112 +1,96 @@
-<div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=220&section=header&text=Kumud&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Kumud, Full-Stack Developer" />
- 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=600&lines=Hello+World!+%F0%9F%91%8B;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+Python;Let's+connect+and+build+something" alt="Typing introduction" />
- 
-<br />
- 
-<a href="https://www.linkedin.com/in/kumudkode/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:raj94971@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://medium.com/@Kumudkode"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://codepen.io/Kumudkode"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
- 
-</div>
- 
-<br />
- 
-## ⚡ Tech Stack
- 
-<div align="center">
- 
-<table>
-  <tr>
-    <td align="right"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,wordpress" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, Bootstrap, WordPress" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,firebase,npm" alt="Node.js, Express, FastAPI, MongoDB, Firebase, npm" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>AI and Data</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Python, PyTorch, TensorFlow" />
-      <br />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,cpp,java" alt="C, C++, Java" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Cloud and Git</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,gcp,aws" alt="Git, GitHub, Google Cloud, AWS" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Design</b></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Figma, Photoshop, Illustrator" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Editors</b></td>
-    <td><img src="https://skillicons.dev/icons?i=vscode,webstorm,pycharm,idea" alt="VS Code, WebStorm, PyCharm, IntelliJ IDEA" /></td>
-  </tr>
-</table>
- 
-</div>
- 
-<br />
- 
-## 📊 GitHub Analytics
- 
-<div align="center">
- 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumudkode&theme=tokyonight" width="100%" alt="Profile details" />
- 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kumudkode&theme=tokyonight" width="49%" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kumudkode&theme=tokyonight" width="49%" alt="Top languages" />
- 
-<img src="https://streak-stats.demolab.com?user=kumudkode&theme=tokyonight&hide_border=true&border_radius=12" width="70%" alt="Contribution streak" />
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kumudkode&theme=tokyo-night&area=true&hide_border=true&radius=12" width="100%" alt="Activity graph" />
- 
-</div>
- 
-<br />
- 
-## 🕹️ Contributions
- 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg">
-  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-</div>
- 
-<br />
- 
-## ✍️ Dev Quote
- 
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
-</div>
- 
-<br />
- 
-<div align="center">
- 
-### ☕ Support my work
- 
-<a href="https://buymeacoffee.com/Kumudkode"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
- 
-<br /><br />
- 
-<img src="https://komarev.com/ghpvc/?username=kumudkode&style=flat-square&color=4f46e5&label=Profile+views" alt="Profile views" />
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=120&section=footer" width="100%" alt="" />
- 
-</div>
- 
+<img src="./orbit.svg" width="100%" alt="Kumud Ranjan · Full-stack developer · Noida, India">
+
+<p align="center">
+  <a href="#mission-control">Mission control</a>  ·
+  <a href="#careconnect">CareConnect</a>  ·
+  <a href="#engineering-log">Engineering log</a>  ·
+  <a href="https://github.com/kumudkode?tab=repositories">All repositories ↗</a>
+</p>
+
+## Mission control
+
+I'm **Kumud Ranjan**, an Associate Analyst at GlobalLogic building full-stack applications. I like projects that start with a messy input and end with a clear next step. In CareConnect, that input is a photo of a prescription.
+
+I work mostly with **JavaScript, React and Next.js**. On the backend, I’m learning Spring Boot by building a user management system in Java.
+
+## CareConnect
+
+`01 / FEATURED MISSION`　 **AI-assisted patient care and medication management**
+
+[Launch the demo ↗](https://careconnectweb.vercel.app) · [Explore the source ↗](https://github.com/kumudkode/CareConnect)
+
+A prescription photo is easy to save and hard to use as a daily checklist. I built CareConnect for my MCA project to connect that photo to a medicine inventory, reminders and a dashboard.
+
+**Choose a seat on the flight deck.**
+
+<details>
+<summary><b>01　Patient view</b>　·　Follow a prescription from upload to reminder</summary>
+
+1. Upload a prescription image in JPG, PNG or WebP format.
+2. Compare the extracted medicine details with the original in a review table.
+3. Save the reviewed entries to the medicine inventory and set reminders.
+4. Return to the dashboard to check medicines and view trends in recorded vitals.
+
+For a demo, use fictional data. One detail worth checking is whether a blurry dosage is easy to spot before saving.
+
+</details>
+
+<details>
+<summary><b>02　Clinician view</b>　·　See what changes with the role</summary>
+
+The patient dashboard focuses on one person’s routine. The clinician dashboard opens with a roster and group statistics so a clinician can start with an overview and then look at an individual record.
+
+The design question I keep coming back to is **what does each person need to see first?**
+
+</details>
+
+<details>
+<summary><b>03　Engineering view</b>　·　Open the system map</summary>
+
+| Component | What it does |
+| --- | --- |
+| Next.js App Router | Organizes the patient and clinician screens |
+| Firebase Authentication | Handles email and password sign-in |
+| Cloud Firestore and Storage | Store structured records and uploaded files |
+| Recharts | Plots changes in recorded vitals |
+| Groq | Powers Maya, the conversational assistant |
+
+The key handoff is the **review table**. It gives the user a chance to compare extracted text with the source before it becomes part of their daily routine.
+
+</details>
+
+## Engineering log
+
+| Signal | Project | What I’m working on |
+| --- | --- | --- |
+| `BUILDING` | User Management System | Java, Spring Boot and Maven. Following a request from the HTTP endpoint to the service layer. |
+| `BUILT` | Shell Utility Toolkit | Linux shell utilities with automated tests and GitHub Actions. |
+| `EXPLORING` | FDE Assistant | A prototype idea for tracing how an unfamiliar system works across onboarding guides and architecture documents. |
+
+<details>
+<summary><b>Decode a short transmission</b>　·　JavaScript challenge</summary>
+
+What order will these messages arrive in?
+
+```js
+console.log("Launch");
+setTimeout(() => console.log("Orbit"), 0);
+Promise.resolve().then(() => console.log("Signal"));
+console.log("Liftoff");
+```
+
+<details>
+<summary>Reveal the flight log</summary>
+
+**Launch → Liftoff → Signal → Orbit**
+
+The two synchronous logs run first. The promise callback runs as a microtask before the browser picks up the timer task. A zero delay still leaves the timer waiting for its turn.
+
+</details>
+</details>
+
+---
+
+**Open channel**　 If you try CareConnect, I’d love to hear where you paused or had to guess what to do next. [Send project feedback ↗](https://github.com/kumudkode/CareConnect/issues)
+
+<p align="center"><a href="#mission-control">↑ Return to mission control</a></p>
