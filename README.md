@@ -1,197 +1,112 @@
-<h2 align="left">Hi 👋! My name is Kumud and I'm a Full-Stack Developer</h2>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <img height="" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHprcG12ZG1oeG93cDVuZ3d1N3ZlM3NkemZ4ejkxbDNsdjQ5MThweSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1GEATImIxEXVR79Dhk/giphy.gif"  />
-</div>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=kumudkode&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=true"&border_radius=20" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kumudkode&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=true"&border_radius=20" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=kumudkode&locale=en&mode=daily&theme=gruvbox&hide_border=true&border_radius=20" height="144" alt="streak graph"  />
-</div>
-
-###
-
-<br clear="both">
-
-<img align="right" height="180" src="https://media.giphy.com/media/EhrOeJZDgdREHTJxcQ/giphy.gif?cid=ecf05e4707lv50guqjjvpr7agktieb3i23iee4n3yrlkqmnl&ep=v1_gifs_related&rid=giphy.gif&ct=g"  />
-
-###
-
-<h4 align="left">▄︻テ𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤 ══━一💥</h4>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="30" alt="webstorm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-</div>
-
-###
-
-<p align="left">====================================================</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="30" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/illustrator/illustrator-plain.svg" height="30" alt="illustrator logo"  />
-</div>
-
-###
-
-<p align="left">====================================================</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="30" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="30" alt="kaggle logo"  />
-</div>
-
-###
-
-<p align="left">====================================================</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-</div>
-
-###
-
-<p align="left">====================================================</p>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="30" alt="google logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="30" alt="amazonwebservices logo"  />
-</div>
-
-###
-
-<p align="left">====================================================</p>
-
-###
-
-<br clear="both">
-
-<div align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kumudkode&theme=tokyo-day&area=true&hide_border=true&hide_title=true" height="200" alt="activity-graph graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=kumudkode&no-bg=true&no-frame=true&theme=gruvbox" height="150" alt="trophy graph"  />
-</div>
-
-###
-
 <div align="center">
-  <img src="https://profile-counter.glitch.me/kumudkode/count.svg?"  />
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=220&section=header&text=Kumud&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Kumud, Full-Stack Developer" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=600&lines=Hello+World!+%F0%9F%91%8B;I+build+full-stack+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+Python;Let's+connect+and+build+something" alt="Typing introduction" />
+ 
+<br />
+ 
+<a href="https://www.linkedin.com/in/kumudkode/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:raj94971@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://medium.com/@Kumudkode"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://codepen.io/Kumudkode"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+ 
 </div>
-
-###
-
+ 
+<br />
+ 
+## ⚡ Tech Stack
+ 
+<div align="center">
+ 
+<table>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,wordpress" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, Bootstrap, WordPress" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,firebase,npm" alt="Node.js, Express, FastAPI, MongoDB, Firebase, npm" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI and Data</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Python, PyTorch, TensorFlow" />
+      <br />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,java" alt="C, C++, Java" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud and Git</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,gcp,aws" alt="Git, GitHub, Google Cloud, AWS" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Figma, Photoshop, Illustrator" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Editors</b></td>
+    <td><img src="https://skillicons.dev/icons?i=vscode,webstorm,pycharm,idea" alt="VS Code, WebStorm, PyCharm, IntelliJ IDEA" /></td>
+  </tr>
+</table>
+ 
+</div>
+ 
+<br />
+ 
+## 📊 GitHub Analytics
+ 
+<div align="center">
+ 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumudkode&theme=tokyonight" width="100%" alt="Profile details" />
+ 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kumudkode&theme=tokyonight" width="49%" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kumudkode&theme=tokyonight" width="49%" alt="Top languages" />
+ 
+<img src="https://streak-stats.demolab.com?user=kumudkode&theme=tokyonight&hide_border=true&border_radius=12" width="70%" alt="Contribution streak" />
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kumudkode&theme=tokyo-night&area=true&hide_border=true&radius=12" width="100%" alt="Activity graph" />
+ 
+</div>
+ 
+<br />
+ 
+## 🕹️ Contributions
+ 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg" width="100%">
 </picture>
-
-###
-<div align="left">
-  <h3>✍️ Random Dev Quote</h3>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
 </div>
-
-<p align="left">𝐻𝑒𝓁𝓁𝑜 𝒲𝑜𝓇𝓁𝒹!!<br>𝒞𝑜𝓃𝓃𝑒𝒸𝓉 𝓌𝒾𝓉𝒽 𝓂𝑒</p>
-
-###
-
-<div align="left">
-  <a href="https://codepen.io/Kumudkode" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="codepen logo"  />
-  </a>
-  <a href="https://medium.com/@Kumudkode" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="medium logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/kumudkode/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="raj94971@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
+ 
+<br />
+ 
+## ✍️ Dev Quote
+ 
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
 </div>
-<div align="left">
-  <h3>💰 You can help me by Donating</h3>
-  <a href="https://buymeacoffee.com/Kumudkode">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
+ 
+<br />
+ 
+<div align="center">
+ 
+### ☕ Support my work
+ 
+<a href="https://buymeacoffee.com/Kumudkode"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+ 
+<br /><br />
+ 
+<img src="https://komarev.com/ghpvc/?username=kumudkode&style=flat-square&color=4f46e5&label=Profile+views" alt="Profile views" />
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=120&section=footer" width="100%" alt="" />
+ 
 </div>
-###
+ 
