@@ -44,14 +44,12 @@ I build web applications, interactive tools and developer utilities. My interest
 
 <img src="./assets/contribution-summary.svg" width="100%" alt="Public commits, authored pull requests, merged pull requests, and repositories touched in the last 12 months">
 
-<!-- ACTIVITY:START -->
-_Data pending the first successful profile workflow run. No placeholder counts are used._
-<!-- ACTIVITY:END -->
+<img src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph">
 
-### 05 / Repository languages
+## ✦ Top repositories
 
-<!-- LANGUAGES:START -->
-_Language breakdown will appear after the first successful workflow run._
-<!-- LANGUAGES:END -->
+<!-- REPOS:START -->
+_Top repositories appear here after the first workflow run._
+<!-- REPOS:END -->
 
 <sub>Public GitHub activity · rolling 365 days · automatically refreshed daily. Repository languages describe code in the repository, not individual proficiency.</sub>
