@@ -62,7 +62,14 @@ I'm **Kumud Ranjan**, an Associate Analyst at GlobalLogic building full-stack ap
 ## ✦ Top repositories
 
 <!-- REPOS:START -->
-_Top repositories appear here after the first workflow run._
+| Repository | About | Language | ★ |
+| --- | --- | --- | --- |
+| [**Learning-management-system**](https://github.com/kumudkode/Learning-management-system) | Its a Learning Management System web app that made on Nextjs | — | 1 |
+| [**Portfolio**](https://github.com/kumudkode/Portfolio) | This will include some of my projects and works | HTML | 1 |
+| [**JAVA_DSA**](https://github.com/kumudkode/JAVA_DSA) | This repository offers clear Java implementations alongside engaging animations to make even the mos | Java | 1 |
+| [**Shell-utility-toolkit**](https://github.com/kumudkode/Shell-utility-toolkit) | From this Shell Utility Toolkit project, you’ll learn practically important DevOps + Linux scripting | Shell | 1 |
+| [**sysinfo-cli**](https://github.com/kumudkode/sysinfo-cli) | Goal: A single working shell script that shows system information — CPU, memory, disk, uptime, and n | Shell | 1 |
+| [**maze-runner**](https://github.com/kumudkode/maze-runner) | Maze Runner An interactive maze generator and pathfinding visualizer built with vanilla JavaScript,  | JavaScript | 1 |
 <!-- REPOS:END -->
 
 <p align="center"><sub>Quote, stats and repo list refresh daily with GitHub Actions.</sub></p>
