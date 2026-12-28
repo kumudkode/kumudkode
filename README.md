@@ -1,68 +1,57 @@
-<img src="./assets/hero.svg" width="100%" alt="Kumud Ranjan · Full-stack developer">
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="kumudkode — build, explore, contribute"></p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/kumudkode"><img src="https://img.shields.io/badge/LinkedIn-08080d?style=for-the-badge&logo=linkedin&logoColor=67e8f9" alt="LinkedIn"></a>
-  <a href="https://kumudkode.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-08080d?style=for-the-badge&logo=githubpages&logoColor=a78bfa" alt="Portfolio"></a>
-  <a href="mailto:connect.kumud@gmail.com"><img src="https://img.shields.io/badge/Email-08080d?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"></a>
-  <a href="https://github.com/kumudkode?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-08080d?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
+  <a href="https://kumudkode.github.io/kumudkode/">Interactive portfolio ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kumudkode?tab=repositories">Repositories ↗</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Akumudkode+is%3Apublic">Pull requests ↗</a>
 </p>
 
-<img src="./assets/quote.svg" width="100%" alt="Quote of the day">
+### 01 / About
 
-## ✦ About
+I build web applications, interactive tools and developer utilities. My interests include full-stack engineering, AI integrations, algorithms, automation and open-source software. Currently exploring Java and Spring Boot through hands-on projects.
 
-I'm **Kumud Ranjan**, an Associate Analyst at GlobalLogic building full-stack applications. I like projects that start with a messy input and end with a clear next step.
-
-- 🎓 Master of Computer Applications, Amity University
-- 💼 MERN Stack Intern, GeeksforGeeks (2022): built a food delivery platform
-- 🌱 Now learning Spring Boot by building a user management system in Java
-
-## ✦ Featured work
+### 02 / Selected work
 
 <p align="center">
-  <a href="https://github.com/kumudkode/CareConnect"><img src="./assets/card-careconnect.svg" width="49%" alt="CareConnect"></a>
-  <a href="https://github.com/kumudkode/maze-runner"><img src="./assets/card-maze.svg" width="49%" alt="Maze Runner"></a>
-  <a href="https://github.com/kumudkode/Shell-Utility-Toolkit"><img src="./assets/card-toolkit.svg" width="49%" alt="Shell Utility Toolkit"></a>
-  <a href="https://github.com/kumudkode/Portfolio"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio"></a>
+<a href="https://github.com/kumudkode/CareConnect"><img src="./assets/card-careconnect.svg" width="49%" alt="CareConnect — AI-assisted healthcare tools"></a>
+<a href="https://github.com/kumudkode/maze-runner"><img src="./assets/card-maze.svg" width="49%" alt="Maze Runner — pathfinding and maze visualization"></a>
+<a href="https://github.com/kumudkode/Shell-Utility-Toolkit"><img src="./assets/card-toolkit.svg" width="49%" alt="Shell Utility Toolkit — automation and developer tools"></a>
+<a href="https://github.com/kumudkode/Portfolio"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio — frontend and interactive interfaces"></a>
 </p>
 
-<p align="center">
-  <a href="https://careconnectweb.vercel.app">▶ CareConnect live</a> ·
-  <a href="https://kumudkode.github.io/maze-runner/">▶ Maze Runner live</a> ·
-  <a href="https://kumudkode.github.io/Portfolio/">▶ Portfolio live</a>
-</p>
+[CareConnect live ↗](https://careconnectweb.vercel.app) · [Maze Runner live ↗](https://kumudkode.github.io/maze-runner/) · [Portfolio live ↗](https://kumudkode.github.io/Portfolio/)
 
-<details>
-<summary><b>Inside CareConnect</b> · how a prescription becomes a routine</summary>
+<details><summary>Inside CareConnect — implementation notes</summary>
 
-1. Upload a prescription image.
-2. Gemini extracts the medicine details.
-3. Review them against the original before saving.
-4. Track medicines, reminders and vitals on the dashboard. Maya, the assistant, runs on Groq.
+- Upload a prescription image and extract medicine details with Gemini.
+- Review extracted details against the original before saving.
+- Track medicines, reminders and vitals. Maya uses Groq.
 
 </details>
 
-## ✦ Stack and skill levels
+### 03 / Engineering toolkit
 
-| Level | Tools |
-| --- | --- |
-| **Core**: in my main projects | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| **Project experience** | Firebase, Gemini, Groq, Recharts, GSAP, Shell, GitHub Actions |
-| **Also worked with** | Node.js, Express, MongoDB, MySQL, Django, Python, AWS |
-| **Learning** | Java, Spring Boot |
+<img src="./assets/toolkit.svg" width="100%" alt="Core and project technologies grouped by experience">
 
-<img src="./assets/skills.svg" width="100%" alt="Tech stack marquee and language share">
+| Experience | Technologies |
+| :--- | :--- |
+| Core | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| Project experience | Firebase, Gemini, Groq, Recharts, GSAP, Shell, GitHub Actions |
+| Also worked with | Node.js, Express, MongoDB, MySQL, Django, Python, AWS |
+| Exploring | Java, Spring Boot |
 
-## ✦ Contributions
+### 04 / Contributions
 
-<img src="./assets/activity.svg" width="100%" alt="Contribution activity and streaks">
+<img src="./assets/contribution-summary.svg" width="100%" alt="Public commits, authored pull requests, merged pull requests, and repositories touched in the last 12 months">
 
-<img src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph">
+<!-- ACTIVITY:START -->
+_Data pending the first successful profile workflow run. No placeholder counts are used._
+<!-- ACTIVITY:END -->
 
-## ✦ Top repositories
+### 05 / Repository languages
 
-<!-- REPOS:START -->
-_Top repositories appear here after the first workflow run._
-<!-- REPOS:END -->
+<!-- LANGUAGES:START -->
+_Language breakdown will appear after the first successful workflow run._
+<!-- LANGUAGES:END -->
 
-<p align="center"><sub>Quote, stats and repo list refresh daily with GitHub Actions.</sub></p>
+<sub>Public GitHub activity · rolling 365 days · automatically refreshed daily. Repository languages describe code in the repository, not individual proficiency.</sub>
