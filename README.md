@@ -1,96 +1,68 @@
-<img src="./orbit.svg" width="100%" alt="Kumud Ranjan · Full-stack developer · Noida, India">
+<img src="./assets/hero.svg" width="100%" alt="Kumud Ranjan · Full-stack developer">
 
 <p align="center">
-  <a href="#mission-control">Mission control</a>  ·
-  <a href="#careconnect">CareConnect</a>  ·
-  <a href="#engineering-log">Engineering log</a>  ·
-  <a href="https://github.com/kumudkode?tab=repositories">All repositories ↗</a>
+  <a href="https://linkedin.com/in/kumudkode"><img src="https://img.shields.io/badge/LinkedIn-08080d?style=for-the-badge&logo=linkedin&logoColor=67e8f9" alt="LinkedIn"></a>
+  <a href="https://kumudkode.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-08080d?style=for-the-badge&logo=githubpages&logoColor=a78bfa" alt="Portfolio"></a>
+  <a href="mailto:connect.kumud@gmail.com"><img src="https://img.shields.io/badge/Email-08080d?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"></a>
+  <a href="https://github.com/kumudkode?tab=repositories"><img src="https://img.shields.io/badge/All%20repos-08080d?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
 </p>
 
-## Mission control
+<img src="./assets/quote.svg" width="100%" alt="Quote of the day">
 
-I'm **Kumud Ranjan**, an Associate Analyst at GlobalLogic building full-stack applications. I like projects that start with a messy input and end with a clear next step. In CareConnect, that input is a photo of a prescription.
+## ✦ About
 
-I work mostly with **JavaScript, React and Next.js**. On the backend, I’m learning Spring Boot by building a user management system in Java.
+I'm **Kumud Ranjan**, an Associate Analyst at GlobalLogic building full-stack applications. I like projects that start with a messy input and end with a clear next step.
 
-## CareConnect
+- 🎓 Master of Computer Applications, Amity University
+- 💼 MERN Stack Intern, GeeksforGeeks (2022): built a food delivery platform
+- 🌱 Now learning Spring Boot by building a user management system in Java
 
-`01 / FEATURED MISSION`　 **AI-assisted patient care and medication management**
+## ✦ Featured work
 
-[Launch the demo ↗](https://careconnectweb.vercel.app) · [Explore the source ↗](https://github.com/kumudkode/CareConnect)
+<p align="center">
+  <a href="https://github.com/kumudkode/CareConnect"><img src="./assets/card-careconnect.svg" width="49%" alt="CareConnect"></a>
+  <a href="https://github.com/kumudkode/maze-runner"><img src="./assets/card-maze.svg" width="49%" alt="Maze Runner"></a>
+  <a href="https://github.com/kumudkode/Shell-Utility-Toolkit"><img src="./assets/card-toolkit.svg" width="49%" alt="Shell Utility Toolkit"></a>
+  <a href="https://github.com/kumudkode/Portfolio"><img src="./assets/card-portfolio.svg" width="49%" alt="Portfolio"></a>
+</p>
 
-A prescription photo is easy to save and hard to use as a daily checklist. I built CareConnect for my MCA project to connect that photo to a medicine inventory, reminders and a dashboard.
-
-**Choose a seat on the flight deck.**
+<p align="center">
+  <a href="https://careconnectweb.vercel.app">▶ CareConnect live</a> ·
+  <a href="https://kumudkode.github.io/maze-runner/">▶ Maze Runner live</a> ·
+  <a href="https://kumudkode.github.io/Portfolio/">▶ Portfolio live</a>
+</p>
 
 <details>
-<summary><b>01　Patient view</b>　·　Follow a prescription from upload to reminder</summary>
+<summary><b>Inside CareConnect</b> · how a prescription becomes a routine</summary>
 
-1. Upload a prescription image in JPG, PNG or WebP format.
-2. Compare the extracted medicine details with the original in a review table.
-3. Save the reviewed entries to the medicine inventory and set reminders.
-4. Return to the dashboard to check medicines and view trends in recorded vitals.
-
-For a demo, use fictional data. One detail worth checking is whether a blurry dosage is easy to spot before saving.
+1. Upload a prescription image.
+2. Gemini extracts the medicine details.
+3. Review them against the original before saving.
+4. Track medicines, reminders and vitals on the dashboard. Maya, the assistant, runs on Groq.
 
 </details>
 
-<details>
-<summary><b>02　Clinician view</b>　·　See what changes with the role</summary>
+## ✦ Stack and skill levels
 
-The patient dashboard focuses on one person’s routine. The clinician dashboard opens with a roster and group statistics so a clinician can start with an overview and then look at an individual record.
-
-The design question I keep coming back to is **what does each person need to see first?**
-
-</details>
-
-<details>
-<summary><b>03　Engineering view</b>　·　Open the system map</summary>
-
-| Component | What it does |
+| Level | Tools |
 | --- | --- |
-| Next.js App Router | Organizes the patient and clinician screens |
-| Firebase Authentication | Handles email and password sign-in |
-| Cloud Firestore and Storage | Store structured records and uploaded files |
-| Recharts | Plots changes in recorded vitals |
-| Groq | Powers Maya, the conversational assistant |
+| **Core**: in my main projects | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
+| **Project experience** | Firebase, Gemini, Groq, Recharts, GSAP, Shell, GitHub Actions |
+| **Also worked with** | Node.js, Express, MongoDB, MySQL, Django, Python, AWS |
+| **Learning** | Java, Spring Boot |
 
-The key handoff is the **review table**. It gives the user a chance to compare extracted text with the source before it becomes part of their daily routine.
+<img src="./assets/skills.svg" width="100%" alt="Tech stack marquee and language share">
 
-</details>
+## ✦ Contributions
 
-## Engineering log
+<img src="./assets/activity.svg" width="100%" alt="Contribution activity and streaks">
 
-| Signal | Project | What I’m working on |
-| --- | --- | --- |
-| `BUILDING` | User Management System | Java, Spring Boot and Maven. Following a request from the HTTP endpoint to the service layer. |
-| `BUILT` | Shell Utility Toolkit | Linux shell utilities with automated tests and GitHub Actions. |
-| `EXPLORING` | FDE Assistant | A prototype idea for tracing how an unfamiliar system works across onboarding guides and architecture documents. |
+<img src="https://raw.githubusercontent.com/kumudkode/kumudkode/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph">
 
-<details>
-<summary><b>Decode a short transmission</b>　·　JavaScript challenge</summary>
+## ✦ Top repositories
 
-What order will these messages arrive in?
+<!-- REPOS:START -->
+_Top repositories appear here after the first workflow run._
+<!-- REPOS:END -->
 
-```js
-console.log("Launch");
-setTimeout(() => console.log("Orbit"), 0);
-Promise.resolve().then(() => console.log("Signal"));
-console.log("Liftoff");
-```
-
-<details>
-<summary>Reveal the flight log</summary>
-
-**Launch → Liftoff → Signal → Orbit**
-
-The two synchronous logs run first. The promise callback runs as a microtask before the browser picks up the timer task. A zero delay still leaves the timer waiting for its turn.
-
-</details>
-</details>
-
----
-
-**Open channel**　 If you try CareConnect, I’d love to hear where you paused or had to guess what to do next. [Send project feedback ↗](https://github.com/kumudkode/CareConnect/issues)
-
-<p align="center"><a href="#mission-control">↑ Return to mission control</a></p>
+<p align="center"><sub>Quote, stats and repo list refresh daily with GitHub Actions.</sub></p>

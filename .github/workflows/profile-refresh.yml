@@ -1,0 +1,30 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "35 18 * * *" # 00:05 IST daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile-refresh.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data
+          git diff --cached --quiet || (git commit -m "chore: daily profile refresh" && git push)
